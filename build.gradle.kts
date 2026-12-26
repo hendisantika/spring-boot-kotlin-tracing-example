@@ -1,6 +1,6 @@
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
-val micrometer_tracing = "1.8.0"
+val micrometer_tracing = "1.8.1"
 
 plugins {
     id("org.springframework.boot") version "4.2.0"
